@@ -1,0 +1,74 @@
+/* 全域設定 */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 導覽列 */
+.navbar-brand {
+    font-weight: bold;
+}
+.navbar .btn-primary {
+    font-weight: 500;
+}
+
+/* 卡片 */
+.card {
+    position: relative; /* ✅ 新增，讓愛心可以定位在卡片內 */
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+.card-img-top {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* 愛心收藏 */
+.favorite-icon {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 28px; /* 可以稍微大一點 */
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.3s, transform 0.2s; /* 加 transform 效果 */
+    z-index: 10;
+}
+.favorite-icon:hover {
+    transform: scale(1.2); /* 滑鼠移上去放大 */
+}
+.favorite-icon.active {
+    color: red;
+}
+
+/* 搜尋區塊 */
+.search-box {
+    margin: 20px 0;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* 標籤 */
+.tags span {
+    margin-right: 5px;
+}
+
+/* 推薦展覽 */
+.recommendation a {
+    text-decoration: none;
+}
+
+/* 回列表按鈕 */
+.back-link {
+    margin-bottom: 20px;
+    display: inline-block;
+}
